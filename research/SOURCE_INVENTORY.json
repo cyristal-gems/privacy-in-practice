@@ -1,8 +1,8 @@
 {
   "asOf": "2026-11-30",
   "scope": "Sources cited by published records only; not an exhaustive-law or availability certification.",
-  "publishedRecords": 341,
-  "uniqueSourceUrls": 1409,
+  "publishedRecords": 352,
+  "uniqueSourceUrls": 1446,
   "sources": [
     {
       "url": "https://acc.dwd.wisconsin.gov/er/civilrights/discrimination/socialmedia.htm",
@@ -413,6 +413,13 @@
       ]
     },
     {
+      "url": "https://archive.legmt.gov/content/Laws%20and%20Constitution/MCA%20Supplements/session_law_to_code_table_1987.pdf",
+      "publisher": "archive.legmt.gov",
+      "recordIds": [
+        "mt-health-disclosure"
+      ]
+    },
+    {
       "url": "https://archive.legmt.gov/content/Publications/sales/2015-legislative-review.pdf",
       "publisher": "archive.legmt.gov",
       "recordIds": [
@@ -518,6 +525,27 @@
         "ar-public-cyber",
         "ar-student-online",
         "ar-workplace-social"
+      ]
+    },
+    {
+      "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2001%2FPublic%2FACT1251.pdf",
+      "publisher": "arkleg.state.ar.us",
+      "recordIds": [
+        "ar-genetic-research"
+      ]
+    },
+    {
+      "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Fassembly%2F2023%2F2023R%2FDocuments%2F2023R+Summary+of+General+Legislation.pdf",
+      "publisher": "arkleg.state.ar.us",
+      "recordIds": [
+        "ar-genetic-research"
+      ]
+    },
+    {
+      "url": "https://assembly.state.ny.us/write/upload/comm/postings/2004/20040315_0009663/",
+      "publisher": "assembly.state.ny.us",
+      "recordIds": [
+        "ny-genetic"
       ]
     },
     {
@@ -1055,6 +1083,20 @@
       ]
     },
     {
+      "url": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+      "publisher": "codes.findlaw.com",
+      "recordIds": [
+        "ca-cmia"
+      ]
+    },
+    {
+      "url": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-36/",
+      "publisher": "codes.findlaw.com",
+      "recordIds": [
+        "ca-cmia"
+      ]
+    },
+    {
       "url": "https://codes.findlaw.com/id/title-39-health-and-safety/id-st-sect-39-8304/",
       "publisher": "codes.findlaw.com",
       "recordIds": [
@@ -1569,6 +1611,34 @@
       ]
     },
     {
+      "url": "https://digitalcollections.archives.nysed.gov/Detail/DownloadRepresentation/context/objects/representation_id/39737/id/35158/download/1/version/original#page=1",
+      "publisher": "digitalcollections.archives.nysed.gov",
+      "recordIds": [
+        "ny-genetic"
+      ]
+    },
+    {
+      "url": "https://digitalcollections.archives.nysed.gov/Detail/DownloadRepresentation/context/objects/representation_id/39737/id/35158/download/1/version/original#page=15",
+      "publisher": "digitalcollections.archives.nysed.gov",
+      "recordIds": [
+        "ny-genetic"
+      ]
+    },
+    {
+      "url": "https://digitalcollections.archives.nysed.gov/Detail/DownloadRepresentation/context/objects/representation_id/39737/id/35158/download/1/version/original#page=8",
+      "publisher": "digitalcollections.archives.nysed.gov",
+      "recordIds": [
+        "ny-genetic"
+      ]
+    },
+    {
+      "url": "https://digitalcollections.archives.nysed.gov/index.php/Detail/objects/35158",
+      "publisher": "digitalcollections.archives.nysed.gov",
+      "recordIds": [
+        "ny-genetic"
+      ]
+    },
+    {
       "url": "https://dlg.usg.edu/record/dlg_ggpd_s-ga-bl400-pl4-bs1-bs7-b2005-belec-p-btext",
       "publisher": "dlg.usg.edu",
       "recordIds": [
@@ -2074,10 +2144,24 @@
       ]
     },
     {
+      "url": "https://law.justia.com/cases/nevada/supreme-court/1963/4555-1.html",
+      "publisher": "law.justia.com",
+      "recordIds": [
+        "nv-private-conversations"
+      ]
+    },
+    {
       "url": "https://law.justia.com/cases/pennsylvania/supreme-court/2009/j-113-2008mo.html",
       "publisher": "law.justia.com",
       "recordIds": [
         "pa-mental-health-confidentiality"
+      ]
+    },
+    {
+      "url": "https://law.justia.com/cases/wisconsin/supreme-court/1979/77-692-c-7.html",
+      "publisher": "law.justia.com",
+      "recordIds": [
+        "wi-treatment-confidentiality"
       ]
     },
     {
@@ -2218,6 +2302,13 @@
       "publisher": "law.justia.com",
       "recordIds": [
         "ar-workplace-social"
+      ]
+    },
+    {
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+      "publisher": "law.justia.com",
+      "recordIds": [
+        "ar-genetic-research"
       ]
     },
     {
@@ -2835,6 +2926,13 @@
       "publisher": "law.justia.com",
       "recordIds": [
         "wi-health-confidentiality"
+      ]
+    },
+    {
+      "url": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "publisher": "law.justia.com",
+      "recordIds": [
+        "wi-treatment-confidentiality"
       ]
     },
     {
@@ -4583,9 +4681,17 @@
       ]
     },
     {
+      "url": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-communications"
+      ]
+    },
+    {
       "url": "https://mca.legmt.gov/bills/mca/title_0010/chapter_0020/part_0020/section_0010/0010-0020-0020-0010.html",
       "publisher": "mca.legmt.gov",
       "recordIds": [
+        "mt-health-disclosure",
         "mt-mental-health-digital"
       ]
     },
@@ -4653,10 +4759,39 @@
       ]
     },
     {
+      "url": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0050/0500-0160-0050-0050.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-health-disclosure"
+      ]
+    },
+    {
       "url": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html",
       "publisher": "mca.legmt.gov",
       "recordIds": [
+        "mt-health-disclosure",
         "mt-mental-health-digital"
+      ]
+    },
+    {
+      "url": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0290/0500-0160-0050-0290.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-health-disclosure"
+      ]
+    },
+    {
+      "url": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0300/0500-0160-0050-0300.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-health-disclosure"
+      ]
+    },
+    {
+      "url": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0410/0500-0160-0050-0410.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-health-disclosure"
       ]
     },
     {
@@ -4670,6 +4805,7 @@
       "url": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0520/0500-0160-0050-0520.html",
       "publisher": "mca.legmt.gov",
       "recordIds": [
+        "mt-health-disclosure",
         "mt-mental-health-digital"
       ]
     },
@@ -4677,6 +4813,7 @@
       "url": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0530/0500-0160-0050-0530.html",
       "publisher": "mca.legmt.gov",
       "recordIds": [
+        "mt-health-disclosure",
         "mt-mental-health-digital"
       ]
     },
@@ -4934,10 +5071,24 @@
       ]
     },
     {
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/128773.htm",
+      "publisher": "mylrc.sdlegislature.gov",
+      "recordIds": [
+        "sd-disease-report-confidentiality"
+      ]
+    },
+    {
       "url": "https://mylrc.sdlegislature.gov/api/Documents/91589.html?Year=2001",
       "publisher": "mylrc.sdlegislature.gov",
       "recordIds": [
         "sd-genetic-employment"
+      ]
+    },
+    {
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/98858.html?Year=2003",
+      "publisher": "mylrc.sdlegislature.gov",
+      "recordIds": [
+        "sd-disease-report-confidentiality"
       ]
     },
     {
@@ -4959,6 +5110,13 @@
       "publisher": "mylrc.sdlegislature.gov",
       "recordIds": [
         "sd-student-records"
+      ]
+    },
+    {
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/45858.html?Year=2017",
+      "publisher": "mylrc.sdlegislature.gov",
+      "recordIds": [
+        "sd-eavesdropping"
       ]
     },
     {
@@ -5361,6 +5519,13 @@
       "publisher": "oag.ca.gov",
       "recordIds": [
         "ca-student"
+      ]
+    },
+    {
+      "url": "https://oag.ca.gov/system/files/attachments/press-docs/SB%2081%20Bulletin%20-%20October%202025.pdf",
+      "publisher": "oag.ca.gov",
+      "recordIds": [
+        "ca-cmia"
       ]
     },
     {
@@ -5774,6 +5939,7 @@
       "publisher": "sdlegislature.gov",
       "recordIds": [
         "sd-consumer-genetic-privacy",
+        "sd-eavesdropping",
         "sd-election-deepfakes",
         "sd-genetic-employment",
         "sd-student-records"
@@ -5791,6 +5957,20 @@
       "publisher": "sdlegislature.gov",
       "recordIds": [
         "sd-breach"
+      ]
+    },
+    {
+      "url": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "publisher": "sdlegislature.gov",
+      "recordIds": [
+        "sd-eavesdropping"
+      ]
+    },
+    {
+      "url": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "publisher": "sdlegislature.gov",
+      "recordIds": [
+        "sd-disease-report-confidentiality"
       ]
     },
     {
@@ -5847,6 +6027,13 @@
       "publisher": "sos.vermont.gov",
       "recordIds": [
         "vt-broker"
+      ]
+    },
+    {
+      "url": "https://static.legmt.gov/Laws/MCA-Supplements/2025LegislativeReview_Updated.pdf",
+      "publisher": "static.legmt.gov",
+      "recordIds": [
+        "mt-communications"
       ]
     },
     {
@@ -6020,6 +6207,13 @@
       ]
     },
     {
+      "url": "https://webserver.rilegislature.gov/PublicLaws/law20/law20079.htm",
+      "publisher": "webserver.rilegislature.gov",
+      "recordIds": [
+        "ri-health-confidentiality"
+      ]
+    },
+    {
       "url": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-49.3/11-49.3-4.htm",
       "publisher": "webserver.rilegislature.gov",
       "recordIds": [
@@ -6066,6 +6260,20 @@
       "publisher": "webserver.rilegislature.gov",
       "recordIds": [
         "ri-employee-social"
+      ]
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE43/43-3/43-3-25.htm",
+      "publisher": "webserver.rilegislature.gov",
+      "recordIds": [
+        "ri-health-confidentiality"
+      ]
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "publisher": "webserver.rilegislature.gov",
+      "recordIds": [
+        "ri-health-confidentiality"
       ]
     },
     {
@@ -6845,6 +7053,13 @@
       ]
     },
     {
+      "url": "https://www.assembly.state.ny.us/Reports/PandC/1997govop.html",
+      "publisher": "www.assembly.state.ny.us",
+      "recordIds": [
+        "ny-genetic"
+      ]
+    },
+    {
       "url": "https://www.atg.wa.gov/ALPR",
       "publisher": "www.atg.wa.gov",
       "recordIds": [
@@ -7165,6 +7380,13 @@
       "publisher": "www.dhs.state.il.us",
       "recordIds": [
         "il-mental"
+      ]
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/clientrights/confid-trmtrecs.htm",
+      "publisher": "www.dhs.wisconsin.gov",
+      "recordIds": [
+        "wi-treatment-confidentiality"
       ]
     },
     {
@@ -7813,6 +8035,13 @@
       ]
     },
     {
+      "url": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "publisher": "www.leg.state.nv.us",
+      "recordIds": [
+        "nv-private-conversations"
+      ]
+    },
+    {
       "url": "https://www.leg.state.nv.us/NRS/NRS-218D.html",
       "publisher": "www.leg.state.nv.us",
       "recordIds": [
@@ -7841,6 +8070,13 @@
       "publisher": "www.leg.state.nv.us",
       "recordIds": [
         "nv-mental-health-ai"
+      ]
+    },
+    {
+      "url": "https://www.leg.state.nv.us/Statutes/48th1957/Stats195702.html",
+      "publisher": "www.leg.state.nv.us",
+      "recordIds": [
+        "nv-private-conversations"
       ]
     },
     {
@@ -9081,6 +9317,13 @@
       ]
     },
     {
+      "url": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "publisher": "www.nysenate.gov",
+      "recordIds": [
+        "ny-genetic"
+      ]
+    },
+    {
       "url": "https://www.nysenate.gov/legislation/laws/EDN/2-D",
       "publisher": "www.nysenate.gov",
       "recordIds": [
@@ -9486,6 +9729,13 @@
       "publisher": "www.palegis.us",
       "recordIds": [
         "pa-ai-advertising"
+      ]
+    },
+    {
+      "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+      "publisher": "www.psychology.ca.gov",
+      "recordIds": [
+        "ca-cmia"
       ]
     },
     {
@@ -10007,6 +10257,13 @@
       ]
     },
     {
+      "url": "https://wyoleg.gov/2024/SessionLaws.pdf",
+      "publisher": "wyoleg.gov",
+      "recordIds": [
+        "wy-public-records-privacy"
+      ]
+    },
+    {
       "url": "https://wyoleg.gov/2026/Enroll/SF0020.pdf",
       "publisher": "wyoleg.gov",
       "recordIds": [
@@ -10032,6 +10289,13 @@
       "publisher": "wyoleg.gov",
       "recordIds": [
         "wy-government-data-privacy"
+      ]
+    },
+    {
+      "url": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "publisher": "wyoleg.gov",
+      "recordIds": [
+        "wy-public-records-privacy"
       ]
     }
   ]

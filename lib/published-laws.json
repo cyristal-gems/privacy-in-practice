@@ -16284,5 +16284,495 @@
       ],
       "amendments": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html"
     }
+  },
+  {
+    "id": "mt-health-disclosure",
+    "state": "MT",
+    "title": "Health care information disclosure by providers outside HIPAA",
+    "citation": "MCA §§ 50-16-505, 50-16-525, 50-16-529–530, 50-16-541, 50-16-552–553",
+    "categories": [
+      4
+    ],
+    "url": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html",
+    "statute": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html",
+    "summary": "Limits disclosure of patient information by health care providers outside HIPAA privacy coverage.",
+    "scope": "Part 5 applies only to providers not subject to HIPAA privacy provisions and associated rules, under § 50-16-505.",
+    "rights": "Written authorization protections, qualified examination/copying rights and civil relief.",
+    "obligations": "Conform disclosures to authorization; retain a three-year disclosure log, except specified internal/treatment recipients.",
+    "exemptions": "Need-to-know treatment, administration, qualified research, audits and specified relationships are conditioned by § 529; § 530 addresses public-health, legal-process and other authorized disclosures.",
+    "deadlines": "Respond to written examination/copy requests within ten days; qualifying unusual-circumstance delay requires notice and disposition within 21 days. Civil actions generally within three years of accrual.",
+    "authority": "Attorney General, appropriate county attorney and civil courts.",
+    "penalties": "Compliance orders, pecuniary losses and up to $5,000 additional damages for willful or grossly negligent violations; discretionary fees and litigation expenses.",
+    "enacted": "1987 chapter 632; § 505 applicability limit enacted by 2003 chapter 396.",
+    "effective": "1987-10-01 inferred from MCA § 1-2-201 and the chapter 632 session-law-to-code table, which lists no special commencement provision.",
+    "amendments": "Reviewed current provisions and their section histories. The date inference concerns the original framework; the HIPAA applicability limit is a later change.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html",
+      "scope": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0050/0500-0160-0050-0050.html",
+      "rights": [
+        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0410/0500-0160-0050-0410.html",
+        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0530/0500-0160-0050-0530.html"
+      ],
+      "obligations": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html",
+      "exemptions": [
+        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0050/0500-0160-0050-0050.html",
+        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0290/0500-0160-0050-0290.html",
+        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0300/0500-0160-0050-0300.html"
+      ],
+      "deadlines": [
+        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0410/0500-0160-0050-0410.html",
+        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0530/0500-0160-0050-0530.html"
+      ],
+      "authority": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0520/0500-0160-0050-0520.html",
+      "penalties": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0530/0500-0160-0050-0530.html",
+      "enacted": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html",
+      "effective": [
+        "https://mca.legmt.gov/bills/mca/title_0010/chapter_0020/part_0020/section_0010/0010-0020-0020-0010.html",
+        "https://archive.legmt.gov/content/Laws%20and%20Constitution/MCA%20Supplements/session_law_to_code_table_1987.pdf"
+      ],
+      "amendments": "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html"
+    }
+  },
+  {
+    "id": "mt-communications",
+    "state": "MT",
+    "title": "Privacy in communications: hidden recording and interception",
+    "citation": "MCA § 45-8-213",
+    "categories": [
+      9
+    ],
+    "url": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+    "statute": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+    "summary": "Restricts hidden-device recording without all parties’ knowledge and purposeful electronic interception.",
+    "scope": "Persons engaging in the conduct specified by § 45-8-213; this record focuses on recording and interception.",
+    "rights": "Protection against prohibited hidden recording and electronic interception.",
+    "obligations": "Do not make covered hidden recordings without required knowledge or unlawfully intercept electronic communications.",
+    "exemptions": "Recording exceptions include official-duty conduct, public-meeting speakers, warned participants and specified health-emergency calls. Interception has its own official-duty and warning exceptions; § 69-6-104 remains applicable.",
+    "deadlines": "Required warning or knowledge precedes covered recording; no consumer-request deadline is created here.",
+    "authority": "Montana criminal prosecutors.",
+    "penalties": "Covered recording/interception violations carry up to $500, six months in county jail, or both. Other subsections prescribe different escalating penalties for specified repeated harassment or image offenses.",
+    "enacted": "1973 chapter 513 originally enacted former § 94-8-114; latest listed amendment is 2025 chapter 686 (HB 514).",
+    "effective": "2025-10-01 for HB 514 amendments, as listed in the official legislative review; not an original commencement claim.",
+    "amendments": "Reviewed 2025 code and legislative effective-date table. HB 514 expanded extortion and digitally fabricated-image provisions; this record does not equate those separate offenses with every recording violation.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "scope": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "rights": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "obligations": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "exemptions": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "deadlines": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "authority": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "penalties": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "enacted": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "effective": "https://static.legmt.gov/Laws/MCA-Supplements/2025LegislativeReview_Updated.pdf",
+      "amendments": "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html"
+    }
+  },
+  {
+    "id": "sd-eavesdropping",
+    "state": "SD",
+    "title": "Unauthorized eavesdropping and recording",
+    "citation": "SDCL §§ 23A-35A-20–21",
+    "categories": [
+      9
+    ],
+    "url": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+    "statute": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+    "summary": "Criminalizes specified nonparticipant device-based eavesdropping and jury-deliberation recording.",
+    "scope": "Persons engaging in the communications, conversations and jury-deliberation conduct defined by § 23A-35A-20.",
+    "rights": "Protection against prohibited nonparticipant interception and recording.",
+    "obligations": "Obtain qualifying participant consent or lawful statutory authorization before covered eavesdropping.",
+    "exemptions": "§ 21 exempts court-authorized interception, normal carrier/switchboard operations, necessary carrier work, lawful-process responses and assistance to authorized investigators.",
+    "deadlines": "Consent or authorization must precede covered conduct. Separate judicial-interception orders generally last no longer than necessary or 30 days, subject to authorized extensions.",
+    "authority": "South Dakota criminal prosecutors.",
+    "penalties": "Class 5 felony under § 23A-35A-20.",
+    "enacted": "1980 session laws chapter 181 § 20; amended in 2006 chapter 136 and 2017 chapter 108.",
+    "effective": "2017-07-01 for chapter 108 amendments, inferred under SDCL § 2-14-16; this is not the original 1980 commencement date.",
+    "amendments": "Current chapter and enacted 2017 HB 1028 reviewed; carrier and judicial exceptions are read separately from participant consent.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "scope": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "rights": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "obligations": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "exemptions": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "deadlines": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "authority": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "penalties": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+      "enacted": [
+        "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true",
+        "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/45858.html?Year=2017"
+      ],
+      "effective": [
+        "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/45858.html?Year=2017",
+        "https://sdlegislature.gov/api/Statutes/2-14-16.html"
+      ],
+      "amendments": "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true"
+    }
+  },
+  {
+    "id": "sd-disease-report-confidentiality",
+    "state": "SD",
+    "title": "Confidentiality of communicable-disease reports",
+    "citation": "SDCL §§ 34-22-12.1–12.4",
+    "categories": [
+      4
+    ],
+    "url": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+    "statute": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+    "summary": "Protects mandatory communicable-disease reports as confidential medical information.",
+    "scope": "Reports submitted under § 34-22-12 and persons responsible for recording, reporting or maintaining them.",
+    "rights": "Confidentiality and restrictions on compelled disclosure and evidentiary use, subject to enumerated exceptions.",
+    "obligations": "Protect reports and do not disclose or compel disclosure outside statutory authority.",
+    "exemptions": "Exceptions include nonidentifying statistics, written consent, disease-control enforcement, protecting a named person’s health/life and specified HIV-exposure investigations or judicial orders. Good-faith compliant reporting has statutory protections.",
+    "deadlines": "Protection attaches to covered reports; these confidentiality provisions create no general consumer-request response deadline.",
+    "authority": "Department of Health administers the reports; criminal prosecutors enforce § 12.2.",
+    "penalties": "Knowing or intentional prohibited disclosure, failure to protect, or compelled disclosure is a Class 1 misdemeanor under § 12.2.",
+    "enacted": "1989 chapter 296 §§ 1–4; § 12.1 amended by 2003 chapter 184 (HB 1019).",
+    "effective": "2003-07-01 for chapter 184 amendment, inferred from the enacted act and SDCL § 2-14-16; not an original 1989 commencement claim.",
+    "amendments": "Reviewed current confidentiality, penalty and good-faith provisions alongside the complete 2003 amendment.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "scope": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "rights": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "obligations": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "exemptions": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "deadlines": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "authority": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "penalties": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+      "enacted": [
+        "https://sdlegislature.gov/api/Statutes/34-22.html?all=true",
+        "https://mylrc.sdlegislature.gov/api/Documents/98858.html?Year=2003"
+      ],
+      "effective": [
+        "https://mylrc.sdlegislature.gov/api/Documents/98858.html?Year=2003",
+        "https://mylrc.sdlegislature.gov/api/Documents/128773.htm"
+      ],
+      "amendments": "https://sdlegislature.gov/api/Statutes/34-22.html?all=true"
+    }
+  },
+  {
+    "id": "ri-health-confidentiality",
+    "state": "RI",
+    "title": "Confidential health care information: disclosure and recipient safeguards",
+    "citation": "R.I. Gen. Laws § 5-37.3-4",
+    "categories": [
+      4,
+      8
+    ],
+    "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+    "statute": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+    "summary": "Limits release or transfer of confidential patient information and requires recipient safeguards.",
+    "scope": "Covered health care information, health care providers and third-party recipients retaining the information.",
+    "rights": "Written consent and qualified revocation protections; civil remedies for violations.",
+    "obligations": "Obtain required consent, restrict new uses/transfers and implement need-to-know access and staff confidentiality safeguards.",
+    "exemptions": "Enumerated emergency, care coordination, qualified research, insurance, public-health, legal and other disclosures have conditions. Exceptions do not authorize every request for patient information.",
+    "deadlines": "Consent generally precedes release. Life/health insurance application authorizations expire two years after policy issue; claim authorizations last during the claim, under subsection(d).",
+    "authority": "Civil courts; criminal prosecutors for knowing and intentional violations.",
+    "penalties": "Actual and punitive damages, discretionary attorney fees; knowing and intentional § 4 violations carry up to $5,000 per violation, six months imprisonment, or both.",
+    "enacted": "1978 chapter 297 § 1; current § 4 history includes 2020 chapter 79, article II § 1.",
+    "effective": "2020-07-25 for the 2020 amendment, inferred under § 43-3-25(a) from its passage after July 1; not the original act’s commencement.",
+    "amendments": "Current § 4 and the 2020 enacted amendment reviewed. Its specific penalties are distinguished from the chapter’s separate general penalty section.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "scope": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "rights": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "obligations": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "exemptions": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "deadlines": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "authority": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "penalties": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
+      "enacted": "https://webserver.rilegislature.gov/PublicLaws/law20/law20079.htm",
+      "effective": [
+        "https://webserver.rilegislature.gov/PublicLaws/law20/law20079.htm",
+        "https://webserver.rilegislature.gov/Statutes/TITLE43/43-3/43-3-25.htm"
+      ],
+      "amendments": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm"
+    }
+  },
+  {
+    "id": "wy-public-records-privacy",
+    "state": "WY",
+    "title": "Privacy exceptions to public-records inspection",
+    "citation": "Wyo. Stat. §§ 16-4-203, 16-4-205",
+    "categories": [
+      3,
+      4,
+      7
+    ],
+    "url": "https://wyoleg.gov/statutes/compress/title16.pdf",
+    "statute": "https://wyoleg.gov/statutes/compress/title16.pdf",
+    "summary": "Requires withholding specified personal records from general public inspection.",
+    "scope": "Custodians of Wyoming public records; this record focuses on § 16-4-203(d) privacy exceptions.",
+    "rights": "Protection for listed medical, adoption/welfare, personnel, student, library and other personal records, subject to statutory access exceptions.",
+    "obligations": "Deny inspection of listed records unless another law provides otherwise; provide statutory grounds when a denial statement is requested.",
+    "exemptions": "Some records remain available to the person in interest, supervising officials or other named recipients. Public employment contracts and terms are not confidential personnel files merely because they concern employment.",
+    "deadlines": "Apply exceptions when processing a records request; § 203(e) provides a requested written denial statement rather than a consumer privacy-request clock.",
+    "authority": "Record custodians, district courts and the public-records ombudsman within their respective statutory roles.",
+    "penalties": "§ 16-4-205 permits civil recovery of a penalty up to $750 for knowing or intentional violations; damages may be assessed by the court.",
+    "enacted": "Wyoming Public Records Act; 2024 chapter 88 (SF 35) amended § 203(b)(i).",
+    "effective": "2024-07-01 for chapter 88’s investigatory-record amendment. This does not date the earlier subsection(d) privacy protections.",
+    "amendments": "Reviewed current official Title 16 and enacted 2024 chapter 88. Legislative working drafts are not treated as law.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "scope": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "rights": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "obligations": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "exemptions": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "deadlines": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "authority": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "penalties": "https://wyoleg.gov/statutes/compress/title16.pdf",
+      "enacted": "https://wyoleg.gov/2024/SessionLaws.pdf",
+      "effective": "https://wyoleg.gov/2024/SessionLaws.pdf",
+      "amendments": [
+        "https://wyoleg.gov/statutes/compress/title16.pdf",
+        "https://wyoleg.gov/2024/SessionLaws.pdf"
+      ]
+    }
+  },
+  {
+    "id": "ca-cmia",
+    "state": "CA",
+    "title": "Confidentiality of Medical Information Act: provider disclosures",
+    "citation": "Cal. Civ. Code §§ 56.05, 56.10, 56.36",
+    "categories": [
+      4
+    ],
+    "url": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+    "statute": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+    "summary": "Restricts disclosure of patient medical information by covered health care organizations.",
+    "scope": "Defined health care providers, health care service plans and contractors handling covered medical information.",
+    "rights": "Authorization protections and qualifying private remedies for negligent release.",
+    "obligations": "Obtain authorization unless disclosure is required or permitted; follow restrictions on immigration-enforcement disclosures and foreign court orders.",
+    "exemptions": "Treatment, payment and enumerated legal/public-interest disclosures have conditions. A foreign subpoena alone does not satisfy the California-court requirements described in § 56.10(b)(1).",
+    "deadlines": "Required authorization precedes disclosure; the SB 81 provisions described here applied immediately on September 20, 2025.",
+    "authority": "Civil courts; Attorney General and designated local public officials; relevant administrative authorities under § 56.36.",
+    "penalties": "§ 56.36 provides qualified nominal/actual damages and administrative or civil penalties. Violations causing economic loss or personal injury are misdemeanors under subsection(a).",
+    "enacted": "1981 chapter 782 established the present CMIA framework; 2025 chapter 123 (SB 81) amended §§ 56.05 and 56.10.",
+    "effective": "2025-09-20 for SB 81 amendments, confirmed by California DOJ; not the original CMIA commencement date.",
+    "amendments": "SB81 amended medical-information definitions and provider disclosure rules. Reviewed 2026 statutory reproductions alongside the official DOJ bulletin; the links identify reproduction and government sources separately.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+      "scope": [
+        "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+        "https://oag.ca.gov/system/files/attachments/press-docs/SB%2081%20Bulletin%20-%20October%202025.pdf"
+      ],
+      "rights": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-36/",
+      "obligations": [
+        "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+        "https://oag.ca.gov/system/files/attachments/press-docs/SB%2081%20Bulletin%20-%20October%202025.pdf"
+      ],
+      "exemptions": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+      "deadlines": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+      "authority": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-36/",
+      "penalties": "https://codes.findlaw.com/ca/civil-code/civ-sect-56-36/",
+      "enacted": [
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+        "https://oag.ca.gov/system/files/attachments/press-docs/SB%2081%20Bulletin%20-%20October%202025.pdf"
+      ],
+      "effective": "https://oag.ca.gov/system/files/attachments/press-docs/SB%2081%20Bulletin%20-%20October%202025.pdf",
+      "amendments": [
+        "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/",
+        "https://oag.ca.gov/system/files/attachments/press-docs/SB%2081%20Bulletin%20-%20October%202025.pdf"
+      ]
+    }
+  },
+  {
+    "id": "ar-genetic-research",
+    "state": "AR",
+    "title": "Genetic Research Studies Nondisclosure Act",
+    "citation": "Ark. Code §§ 20-35-101–103; 2001 Act 1251",
+    "categories": [
+      4
+    ],
+    "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+    "statute": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+    "summary": "Restricts disclosure and civil discovery of covered individual genetic-research records.",
+    "scope": "Genetic research studies meeting § 20-35-102’s IRB/federal-research definition and specified stored tissues.",
+    "rights": "Protection against employer/health-insurer disclosure without informed written consent and specified civil discovery.",
+    "obligations": "Obtain separate informed written consent for identifiable specimen disclosure; avoid identification in published results without specific written consent.",
+    "exemptions": "Civil discovery is excepted when the information is the basis of the suit; specimens lacking attached names/SSNs and nonidentifying research/educational publication have specific allowances.",
+    "deadlines": "Required consent precedes disclosure or identification; the act specifies no general request-response deadline.",
+    "authority": "Courts apply the statutory discovery restriction; the act names no separate enforcement agency.",
+    "penalties": "Act 1251 contains no separate fine schedule or express private damages cause; this does not determine remedies under other laws.",
+    "enacted": "2001 Act 1251 (SB 764), approved April 3, 2001.",
+    "effective": "2001-08-13 inferred from absence of a special clause in Act 1251 and the official legislative table for nonemergency 2001 acts.",
+    "amendments": "Original act compared with the 2025 statutory reproduction; the legislative session table resolves the commencement inference.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+      "scope": [
+        "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+        "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2001%2FPublic%2FACT1251.pdf"
+      ],
+      "rights": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+      "obligations": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+      "exemptions": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+      "deadlines": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/",
+      "authority": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2001%2FPublic%2FACT1251.pdf",
+      "penalties": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2001%2FPublic%2FACT1251.pdf",
+      "enacted": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2001%2FPublic%2FACT1251.pdf",
+      "effective": [
+        "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2001%2FPublic%2FACT1251.pdf",
+        "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Fassembly%2F2023%2F2023R%2FDocuments%2F2023R+Summary+of+General+Legislation.pdf"
+      ],
+      "amendments": "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/"
+    }
+  },
+  {
+    "id": "wi-treatment-confidentiality",
+    "state": "WI",
+    "title": "Confidentiality of mental health and substance-use treatment records",
+    "citation": "Wis. Stat. § 51.30",
+    "categories": [
+      4
+    ],
+    "url": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+    "statute": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+    "summary": "Protects registration and treatment records for covered mental-health, developmental-disability and substance-use services.",
+    "scope": "Department, county departments, treatment facilities and other covered service providers holding defined records.",
+    "rights": "Confidentiality, qualified record access and civil remedies.",
+    "obligations": "Release records only with informed written consent or statutory authority; preserve confidentiality on qualifying onward disclosures.",
+    "exemptions": "Conditioned exceptions include designated audits, billing, qualified research, court orders, necessary treatment and emergencies. Federal rules may impose additional protections.",
+    "deadlines": "Obtain required consent before release; subsection(4) contains differing access procedures during treatment and after discharge.",
+    "authority": "Civil courts and criminal prosecutors; Wisconsin DHS administers related confidentiality rules.",
+    "penalties": "Damages, exemplary awards, fees and injunctive relief under subsection(9); subsection(10) provides criminal penalties, with higher sanctions for specified pecuniary-gain disclosures.",
+    "enacted": "1975 laws chapter 430 recodified the framework; subsequent amendments appear in § 51.30 history.",
+    "effective": "1976-12-05 for chapter 430, as described by the Wisconsin Supreme Court in State v. Gebarski; later amendments govern current text.",
+    "amendments": "Reviewed the 2025 statutory reproduction alongside current DHS confidentiality guidance. The cited historical court opinion establishes chapter430’s commencement; current text incorporates subsequent amendments.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "scope": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "rights": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "obligations": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "exemptions": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "deadlines": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "authority": [
+        "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+        "https://www.dhs.wisconsin.gov/clientrights/confid-trmtrecs.htm"
+      ],
+      "penalties": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "enacted": "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+      "effective": "https://law.justia.com/cases/wisconsin/supreme-court/1979/77-692-c-7.html",
+      "amendments": [
+        "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/",
+        "https://www.dhs.wisconsin.gov/clientrights/confid-trmtrecs.htm"
+      ]
+    }
+  },
+  {
+    "id": "nv-private-conversations",
+    "state": "NV",
+    "title": "Surreptitious recording of private conversations",
+    "citation": "NRS §§ 200.650, 200.690",
+    "categories": [
+      9
+    ],
+    "url": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+    "statute": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+    "summary": "Restricts surreptitious device-based intrusion into private conversations of others.",
+    "scope": "Listening, monitoring, recording or attempted intrusion into private conversations under § 200.650; telephone wire interception is separately governed by § 200.620.",
+    "rights": "Protection against unauthorized private-conversation intrusion and qualifying civil recovery.",
+    "obligations": "Obtain authorization from a person engaged in the conversation or satisfy an applicable exception.",
+    "exemptions": "Judicial-interception provisions in §§ 179.410–179.515 and specified public-utility provisions apply; do not extend the private-conversation rule to every telephone recording.",
+    "deadlines": "Authorization precedes covered conduct; these sections create no consumer-request response clock.",
+    "authority": "Nevada criminal prosecutors and civil courts.",
+    "penalties": "Willful and knowing violations are category D felonies. Qualifying civil relief includes greater of actual damages or $100/day with $1,000 minimum, punitive damages and reasonable costs/fees.",
+    "enacted": "1957 chapter 242 (AB 47), approved March 26; § 200.650 later amended in 1973 and 1989.",
+    "effective": "1957-07-01 inferred from chapter 242’s absence of a special date and the contemporaneous NRS 218.530 rule described in Urban Renewal Agency v. Iacometti.",
+    "amendments": "Current official §§ 200.650/690 compared with original 1957 act. The historical July 1 default is not substituted with Nevada’s later October 1 default.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Identified statutory provisions and linked date evidence reviewed; history notes state the scope of date claims.",
+    "fieldSources": {
+      "summary": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "scope": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "rights": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "obligations": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "exemptions": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "deadlines": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "authority": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "penalties": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "enacted": "https://www.leg.state.nv.us/Statutes/48th1957/Stats195702.html",
+      "effective": [
+        "https://www.leg.state.nv.us/Statutes/48th1957/Stats195702.html",
+        "https://law.justia.com/cases/nevada/supreme-court/1963/4555-1.html"
+      ],
+      "amendments": "https://www.leg.state.nv.us/NRS/NRS-200.html"
+    }
+  },
+  {
+    "id": "ny-genetic",
+    "state": "NY",
+    "title": "Confidentiality of genetic tests and biological samples",
+    "citation": "N.Y. Civil Rights Law § 79-l",
+    "categories": [
+      4
+    ],
+    "url": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+    "statute": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+    "summary": "Requires written informed consent for covered genetic testing and disclosure of results.",
+    "scope": "Persons performing defined genetic tests, including DNA-profile analysis, or handling covered results and samples; routine tests are excluded unless purposely identifying genetic variation.",
+    "rights": "Control over testing, named recipients and research storage; protection for nonconsenting relatives’ records.",
+    "obligations": "Use signed, dated consent with required disclosures; obtain further consent for additional recipients and follow sample-retention restrictions.",
+    "exemptions": "Conditioned exceptions include court orders, specified forensic and newborn testing, approved research and result verification. Compliant authorized insurers fall under the separate § 2612 regime.",
+    "deadlines": "Normally destroy samples at testing completion or within 60 days unless longer retention is authorized. Untested DNA may be stored up to ten years with written authorization; longer storage needs explicit consent. Promptly destroy unused research samples after storage consent is withdrawn.",
+    "authority": "Courts and criminal prosecutors apply the violation and misdemeanor provisions in subdivision 5.",
+    "penalties": "Violations of subdivisions 2 or 3 carry a civil fine up to $1,000; willful violations are misdemeanors carrying up to $5,000, 90 days’ imprisonment, or both.",
+    "enacted": "1996 chapter 497 (S.4293-D / A.5796-C), approved August 8, 1996.",
+    "effective": "1996-11-06, calculated as 90 days after approval on August 8, 1996. Bill-jacket cover and contemporaneous sponsor/Insurance Department memoranda support this derived original commencement date.",
+    "amendments": "Assembly reports identify 1997 chapter 645 and 2001 chapter 342 research/retention amendments. Current Senate text governs this record; its 2014 revision metadata is not the original effective date.",
+    "status": "source_checked",
+    "lastReviewed": "2026-11-30",
+    "verificationStatus": "Current statutory provisions and original bill-jacket date evidence reviewed; original commencement is explicitly calculated from that evidence.",
+    "fieldSources": {
+      "summary": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "scope": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "rights": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "obligations": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "exemptions": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "deadlines": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "authority": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "penalties": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+      "enacted": [
+        "https://digitalcollections.archives.nysed.gov/index.php/Detail/objects/35158",
+        "https://digitalcollections.archives.nysed.gov/Detail/DownloadRepresentation/context/objects/representation_id/39737/id/35158/download/1/version/original#page=1"
+      ],
+      "effective": [
+        "https://digitalcollections.archives.nysed.gov/Detail/DownloadRepresentation/context/objects/representation_id/39737/id/35158/download/1/version/original#page=1",
+        "https://digitalcollections.archives.nysed.gov/Detail/DownloadRepresentation/context/objects/representation_id/39737/id/35158/download/1/version/original#page=8",
+        "https://digitalcollections.archives.nysed.gov/Detail/DownloadRepresentation/context/objects/representation_id/39737/id/35158/download/1/version/original#page=15"
+      ],
+      "amendments": [
+        "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+        "https://www.assembly.state.ny.us/Reports/PandC/1997govop.html",
+        "https://assembly.state.ny.us/write/upload/comm/postings/2004/20040315_0009663/"
+      ]
+    }
   }
 ]

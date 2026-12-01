@@ -14,7 +14,6 @@ export default function LawCard({law,defaultExpanded=false}:{law:Law;defaultExpa
  const [openSections,setOpenSections]=useState<string[]>(defaultExpanded?sections.map(([key])=>key):[]);
  const id=useId();
  const toggleAll=()=>{setExpanded(!expanded);setOpenSections(expanded?[]:sections.map(([key])=>key));};
- const permalink=`#${new URLSearchParams({view:"law",law:law.id})}`;
  return <article className="law law-preview">
   <div className="eyebrow">{law.citation} <span className="pending">Source-backed record</span></div>
   {!defaultExpanded&&<h3>{law.title}</h3>}<p>{law.summary}</p>
@@ -26,7 +25,6 @@ export default function LawCard({law,defaultExpanded=false}:{law:Law;defaultExpa
    </section>})}
    <p className="law-reviewed">Source checked: {law.lastReviewed}</p>
   </div>
-  <a className="law-permalink" href={permalink} aria-label={`Link to ${law.title}`}>Link to this law</a>
   <SourceLinks urls={[law.statute,law.url]} label="Legal text sources"/>
  </article>;
 }

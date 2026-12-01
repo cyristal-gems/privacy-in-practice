@@ -1,14 +1,32 @@
-# Privacy law update
+# Privacy law follow-up
 
 Prepared November 30, 2026.
 
-The prepared dataset contains **341 records**: 323 unchanged existing records and 18 reconstructed additions. The Desktop checkout has not been modified because it is read-only in this session.
+The prepared dataset contains **352 records**: 341 unchanged records from the Desktop checkout and 11 additional researched records. Across both updates, 29 of the 30 previously removed IDs have been restored. The Desktop checkout remains at 341 until the follow-up patch is applied.
 
-The exclusions JSON file is deleted. Its build-time dependency is removed. Validation still rejects unresolved placeholders and now verifies record totals, state summaries, all 500 coverage rows, public summaries and the source index.
+The follow-up also removes “Link to this law” from law cards and makes the official Senate roster, district finder and House roster links into styled navigation buttons. Their external destinations are unchanged.
 
-TypeScript, lint with zero warnings, publication checks and the production webpack build pass. No deployment or browser verification was performed.
+The exclusions JSON file remains deleted. Validation continues to check substantive fields, record totals, state summaries, all 500 coverage rows, public summaries and the source index.
 
-## Added records
+## Eleven additions in this follow-up
+
+| State | Record | Statutory source |
+|---|---|---|
+| MT | Health care information disclosure by providers outside HIPAA | [MCA §§ 50-16-505, 50-16-525, 50-16-529–530, 50-16-541, 50-16-552–553](https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html) |
+| MT | Privacy in communications: hidden recording and interception | [MCA § 45-8-213](https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html) |
+| SD | Unauthorized eavesdropping and recording | [SDCL §§ 23A-35A-20–21](https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true) |
+| SD | Confidentiality of communicable-disease reports | [SDCL §§ 34-22-12.1–12.4](https://sdlegislature.gov/api/Statutes/34-22.html?all=true) |
+| RI | Confidential health care information: disclosure and recipient safeguards | [R.I. Gen. Laws § 5-37.3-4](https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm) |
+| WY | Privacy exceptions to public-records inspection | [Wyo. Stat. §§ 16-4-203, 16-4-205](https://wyoleg.gov/statutes/compress/title16.pdf) |
+| CA | Confidentiality of Medical Information Act: provider disclosures | [Cal. Civ. Code §§ 56.05, 56.10, 56.36](https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/) |
+| AR | Genetic Research Studies Nondisclosure Act | [Ark. Code §§ 20-35-101–103; 2001 Act 1251](https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/) |
+| WI | Confidentiality of mental health and substance-use treatment records | [Wis. Stat. § 51.30](https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/) |
+| NV | Surreptitious recording of private conversations | [NRS §§ 200.650, 200.690](https://www.leg.state.nv.us/NRS/NRS-200.html) |
+| NY | Confidentiality of genetic tests and biological samples | [N.Y. Civil Rights Law § 79-l](https://www.nysenate.gov/legislation/laws/CVR/79-L) |
+
+Dates in these records identify whether they concern the original framework or a specified amendment. Derived commencement dates are labeled as inferences with supporting act and default-rule evidence. Current California and Wisconsin statutory reproductions are identified and supplemented with government guidance. Date and source qualifications remain visible in each record.
+
+## First 18 additions already in the Desktop checkout
 
 | State | Record | Supporting source |
 |---|---|---|
@@ -31,39 +49,41 @@ TypeScript, lint with zero warnings, publication checks and the production webpa
 | AZ | Interception of communications and unauthorized pen registers | [A.R.S. §§ 13-3005, 13-3012](https://www.azleg.gov/ars/13/03005.htm) |
 | MT | Montana Consumer Data Privacy Act | [MCA title 30, chapter 14, part 28](https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html) |
 
-## Records still outside publication
+## New York verification
+
+The original [1996 chapter 497 bill jacket](https://digitalcollections.archives.nysed.gov/index.php/Detail/objects/35158) was retrieved and inspected. Its cover (PDF page 1) identifies S.4293-D / A.5796-C and records the Governor’s action on August 8, 1996. The sponsor’s memorandum (PDF page 8, stamped 000013) specifies the ninetieth day after enactment. The Insurance Department letter (PDF page 15, stamped 000020) independently describes the same 90-day commencement.
+
+Adding 90 calendar days to August 8 yields **November 6, 1996**. The record labels this a calculated date supported by the jacket, rather than asserting direct inspection of an effective-date clause in the complete enrolled act. The current Senate statutory text supports the consent, disclosure, retention, exceptions and penalty fields. The 1997 and 2001 Assembly reports support the amendment note; the Senate’s 2014 code-revision metadata is not treated as commencement.
+
+The inspected jacket’s source URLs, page references and SHA-256 are recorded in RESTORATION_REVIEW.json. All 30 prior IDs now have resolved restoration dispositions: 29 restored and one replaced framework consolidated. This does not establish an exhaustive catalogue of New York laws or subsequent case law.
+
+## Consolidated historical framework
 
 The replaced Colorado AI framework (`co-ai-current`) is consolidated into `co-admt-2027` amendment history rather than added as a second current framework.
 
-The following eleven records still need additional verification. Their current-law source leads were located, but complete publishable records were not established. They have not been relabeled verified.
-
-| Record ID | Remaining verification |
-|---|---|
-| `mt-health-disclosure` | Current §50-16-525 and remedies located; complete part-wide coverage and historical commencement review still needed, especially HIPAA applicability under §50-16-505. |
-| `mt-communications` | Current §45-8-213 and 2025 chapter686 located; historical commencement and complete amendment-date evidence still needed. |
-| `sd-eavesdropping` | Current offense and history located; original commencement and complete exception review still needed. |
-| `sd-disease-report-confidentiality` | Current confidentiality text and history located; original effective-date and cross-referenced enforcement review still needed. |
-| `ri-health-confidentiality` | Current disclosure and penalty provisions located; original1978 and later amendment commencement review still needed. |
-| `wy-public-records-privacy` | Current official Title16 located; original enactment/commencement and complete cross-referenced remedies review still needed. Working drafts are not enactment evidence. |
-| `ny-genetic` | Current §79-l located; Senate revision date is not treated as original legal commencement. Original chapter497 and effective-date evidence still needed. |
-| `ca-cmia` | Current official statute endpoints returned403; agency overview and historical code copies alone do not establish a complete current record and amendment history. |
-| `ar-genetic-research` | Original2001 Act1251 and current reproduction located; original commencement and complete current remedies verification still needed. |
-| `wi-treatment-confidentiality` | Current official statute endpoint timed out; DHS guidance and statutory reproduction located, but complete commencement/amendment review still needed. |
-| `nv-private-conversations` | Current §200.650 and remedies located;1957/1989 act history still needs a completed commencement review. Telephone wire interceptions must be distinguished from private conversations. |
-
-Full source leads are in `research/RESTORATION_REVIEW.json`. This document does not establish an exhaustive inventory or a comprehensive subsequent litigation/session-law search.
+Full source leads and dispositions are in `research/RESTORATION_REVIEW.json`. This review is not an exhaustive inventory or a comprehensive subsequent litigation/session-law search.
 
 ## Apply to the Desktop checkout
 
-The companion `privacy-in-practice-update.patch` applies only the data, research documentation and publication-check changes. From the Desktop repository, check the patch before applying it:
+The companion `privacy-in-practice-followup.patch` is based on the Desktop checkout at commit `4abf12e48de6e6dced9bd3cf14e8eb5ae52b9d7d`, which already contains the initial 18 additions. Do not reapply the earlier update patch.
+
+From the Desktop repository:
 
 ```sh
-git apply --check /path/to/privacy-in-practice-update.patch
-git apply /path/to/privacy-in-practice-update.patch
+git apply --check /path/to/privacy-in-practice-followup.patch
+git apply /path/to/privacy-in-practice-followup.patch
 npm run check:publication
 npm run typecheck
 npm run lint -- --max-warnings=0
 npm run build
 ```
 
-The patch does not commit, push or deploy changes.
+The patch does not commit, push or deploy changes. Validation results are recorded in PUBLICATION_VALIDATION.json.
+
+## Unused-code review
+
+Removed the unused featured-state list and the Law type’s internal research-notes field, which publication validation already prohibits in records. The validator’s rejection remains active. All runtime components and library modules are reachable from Next.js entry points; maintenance scripts, public endpoints and research evidence are retained.
+
+Removed 288 obsolete CSS selector branches referring to 69 classes absent from current JSX. This reduces the stylesheet from 73,372 to 56,019 bytes. The map’s dynamically generated coverage classes remain. An AST comparison confirms the remaining 887 selector branches preserve their declarations, order and enclosing media/other conditions. This structural check does not replace a browser layout review.
+
+The stricter TypeScript unused-local/parameter check, lint and publication validation pass. The production build result is recorded in PUBLICATION_VALIDATION.json.

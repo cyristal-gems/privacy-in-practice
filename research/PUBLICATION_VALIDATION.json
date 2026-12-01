@@ -1,25 +1,47 @@
 {
   "checkedOn": "2026-11-30",
-  "publishedRecords": 341,
+  "publishedRecords": 352,
   "states": 50,
-  "addedRecords": 18,
+  "addedRecords": 29,
   "existingRecordsUnchanged": true,
   "reviewedRemovedIds": 30,
-  "unpublishedNeedsFurtherVerification": 11,
+  "unpublishedNeedsFurtherVerification": 0,
   "supersededFrameworksConsolidated": 1,
   "exclusionFileRemoved": true,
   "checks": {
     "publicationValidation": "passed; records, summaries, 500 coverage rows and source index agree",
     "typecheck": "passed",
     "eslintZeroWarnings": "passed",
-    "productionBuild": "passed using npm run build -- --webpack"
+    "productionBuild": "passed using npm run build -- --webpack",
+    "interfaceSourceReview": "Three official navigation links have button styling and unchanged destinations; law-card permalink control removed.",
+    "newYorkDateEvidence": "passed; primary bill-jacket cover and sponsor/Insurance Department memoranda inspected; 1996-08-08 plus 90 days equals 1996-11-06",
+    "strictUnusedCheck": "passed using tsc --noEmit --noUnusedLocals --noUnusedParameters",
+    "retainedCssStructure": "passed; all 887 remaining selector branches preserve declarations, order and enclosing conditions"
   },
   "desktopApplied": false,
   "deployed": false,
   "limitations": [
-    "Desktop source checkout is read-only in this session.",
-    "Eleven former records remain unpublished; source leads and specific missing checks are documented in RESTORATION_REVIEW.json.",
-    "The prior 323 records retain their earlier review dates; this update does not reverify those laws.",
-    "No browser interaction or new hosted deployment was performed."
-  ]
+    "Desktop source checkout is read-only in this session; follow-up patch has not been applied or deployed.",
+    "The original 323 records retain their earlier review dates; this update does not reverify those laws.",
+    "Website layout could not be checked: local preview server failed with listen EPERM.",
+    "New York original commencement is derived from archived approval and contemporaneous memoranda, not direct inspection of the full enrolled act effective-date clause."
+  ],
+  "addedInFollowup": 11,
+  "desktopBaselineRecords": 341,
+  "codeCleanup": {
+    "unusedClasses": 69,
+    "removedSelectors": 288,
+    "cssBytesBefore": 73372,
+    "cssBytesAfter": 56019,
+    "retainedSelectorBranches": 887,
+    "retainedStylesUnchanged": true,
+    "preservedDynamicClasses": [
+      "coverage-base",
+      "coverage-medium",
+      "coverage-high"
+    ],
+    "unusedFeaturedListRemoved": true,
+    "rejectedInternalNotesTypeRemoved": true,
+    "unreferencedRuntimeModules": []
+  }
 }

@@ -31,7 +31,9 @@ export default function StateOverview({code}: {code: string}) {
       <div><h3><Landmark size={16}/> Governor</h3><Person person={info.governor} role="Governor"/></div>
       <div><h3><Users size={16}/> U.S. Senate</h3>
         {info.senators.map(person => <Person key={person.name} person={person} role="U.S. Senator"/>)}
-        <a className="official-roster" href="https://www.senate.gov/senators/" target="_blank" rel="noreferrer">Official Senate roster ↗</a>
+        <div className="official-roster-actions">
+          <a className="official-roster official-roster-button" href="https://www.senate.gov/senators/" target="_blank" rel="noreferrer"><span>Official Senate Roster</span><ArrowUpRight size={15} aria-hidden="true"/></a>
+        </div>
       </div>
       <div><h3><Landmark size={16}/> U.S. House</h3>
         <p className="house-delegation-count">{representatives.length} {representatives.length === 1 ? 'congressional district' : 'congressional districts'}</p>
@@ -45,8 +47,10 @@ export default function StateOverview({code}: {code: string}) {
             </div>)}
           </div>
         </details>}
-        <a className="official-roster" href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noreferrer">Find your district ↗</a>
-        <a className="official-roster" href="https://clerk.house.gov/Members/ViewMemberList" target="_blank" rel="noreferrer">Official House roster ↗</a>
+        <div className="official-roster-actions">
+          <a className="official-roster official-roster-button" href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noreferrer"><span>Find Your District</span><ArrowUpRight size={15} aria-hidden="true"/></a>
+          <a className="official-roster official-roster-button" href="https://clerk.house.gov/Members/ViewMemberList" target="_blank" rel="noreferrer"><span>Official House Roster</span><ArrowUpRight size={15} aria-hidden="true"/></a>
+        </div>
       </div>
     </div>
   </section>;

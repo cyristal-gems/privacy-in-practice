@@ -1,8 +1,8 @@
 {
   "reviewedOn": "2026-11-30",
   "originalRecords": 323,
-  "addedRecords": 18,
-  "publishedRecords": 341,
+  "addedRecords": 29,
+  "publishedRecords": 352,
   "restoredIds": [
     "oh-breach",
     "oh-interception",
@@ -21,7 +21,18 @@
     "ia-interception",
     "or-genetic-privacy",
     "az-interception",
-    "mt-mcdpa"
+    "mt-mcdpa",
+    "mt-health-disclosure",
+    "mt-communications",
+    "sd-eavesdropping",
+    "sd-disease-report-confidentiality",
+    "ri-health-confidentiality",
+    "wy-public-records-privacy",
+    "ca-cmia",
+    "ar-genetic-research",
+    "wi-treatment-confidentiality",
+    "nv-private-conversations",
+    "ny-genetic"
   ],
   "notPublished": [
     {
@@ -30,91 +41,34 @@
       "sources": [
         "https://www.leg.colorado.gov/bills/SB26-189"
       ]
-    },
-    {
-      "id": "mt-health-disclosure",
-      "reason": "Current §50-16-525 and remedies located; complete part-wide coverage and historical commencement review still needed, especially HIPAA applicability under §50-16-505.",
-      "sources": [
-        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html",
-        "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0530/0500-0160-0050-0530.html"
-      ]
-    },
-    {
-      "id": "mt-communications",
-      "reason": "Current §45-8-213 and 2025 chapter686 located; historical commencement and complete amendment-date evidence still needed.",
-      "sources": [
-        "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html"
-      ]
-    },
-    {
-      "id": "sd-eavesdropping",
-      "reason": "Current offense and history located; original commencement and complete exception review still needed.",
-      "sources": [
-        "https://sdlegislature.gov/api/Statutes/23A-35A-20.html",
-        "https://sdlegislature.gov/Statutes/23A-35A"
-      ]
-    },
-    {
-      "id": "sd-disease-report-confidentiality",
-      "reason": "Current confidentiality text and history located; original effective-date and cross-referenced enforcement review still needed.",
-      "sources": [
-        "https://sdlegislature.gov/api/Statutes/34-22-12.1.html"
-      ]
-    },
-    {
-      "id": "ri-health-confidentiality",
-      "reason": "Current disclosure and penalty provisions located; original1978 and later amendment commencement review still needed.",
-      "sources": [
-        "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm",
-        "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-9.htm"
-      ]
-    },
-    {
-      "id": "wy-public-records-privacy",
-      "reason": "Current official Title16 located; original enactment/commencement and complete cross-referenced remedies review still needed. Working drafts are not enactment evidence.",
-      "sources": [
-        "https://wyoleg.gov/statutes/compress/title16.pdf"
-      ]
-    },
-    {
-      "id": "ny-genetic",
-      "reason": "Current §79-l located; Senate revision date is not treated as original legal commencement. Original chapter497 and effective-date evidence still needed.",
-      "sources": [
-        "https://www.nysenate.gov/legislation/laws/CVR/79-L"
-      ]
-    },
-    {
-      "id": "ca-cmia",
-      "reason": "Current official statute endpoints returned403; agency overview and historical code copies alone do not establish a complete current record and amendment history.",
-      "sources": [
-        "https://www.cdii.ca.gov/compliance-and-policy/resources/federal-and-state-health-laws/",
-        "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=56.10.&lawCode=CIV"
-      ]
-    },
-    {
-      "id": "ar-genetic-research",
-      "reason": "Original2001 Act1251 and current reproduction located; original commencement and complete current remedies verification still needed.",
-      "sources": [
-        "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2001%2FPublic%2FACT1251.pdf",
-        "https://law.justia.com/codes/arkansas/2024/title-20/subtitle-2/chapter-35/section-20-35-103/"
-      ]
-    },
-    {
-      "id": "wi-treatment-confidentiality",
-      "reason": "Current official statute endpoint timed out; DHS guidance and statutory reproduction located, but complete commencement/amendment review still needed.",
-      "sources": [
-        "https://docs.legis.wisconsin.gov/statutes/statutes/51/30",
-        "https://www.dhs.wisconsin.gov/clientrights/confid-trmtrecs.htm"
-      ]
-    },
-    {
-      "id": "nv-private-conversations",
-      "reason": "Current §200.650 and remedies located;1957/1989 act history still needs a completed commencement review. Telephone wire interceptions must be distinguished from private conversations.",
-      "sources": [
-        "https://www.leg.state.nv.us/NRS/NRS-200.html",
-        "https://www.leg.state.nv.us/Division/Legal/Lawlibrary/Statutes/48th1957/Stats195702.html"
-      ]
     }
   ],
-  "scope": "Research dispositions, not an automated exclusion list. Unresolved records are absent from published data. Original working records were unavailable; additions were reconstructed from cited sources."
+  "scope": "Research dispositions, not an automated exclusion list. Of 30 original removed IDs, 29 are restored and one replaced framework is consolidated. No remaining IDs await factual verification within this restoration review; this is not an exhaustive inventory or subsequent litigation/session-law review.",
+  "restorationPasses": [
+    {
+      "addedRecords": 18,
+      "scope": "Initial reconstructed additions."
+    },
+    {
+      "addedRecords": 10,
+      "scope": "Further official text, amendment-date, default-commencement and remedy review. Some dates explicitly concern amendments rather than original commencement."
+    },
+    {
+      "addedRecords": 1,
+      "scope": "New York current statute and original 1996 chapter 497 bill-jacket date evidence reviewed."
+    }
+  ],
+  "newYorkVerification": {
+    "id": "ny-genetic",
+    "currentStatute": "https://www.nysenate.gov/legislation/laws/CVR/79-L",
+    "billJacket": "https://digitalcollections.archives.nysed.gov/index.php/Detail/objects/35158",
+    "originalPdf": "https://digitalcollections.archives.nysed.gov/Detail/DownloadRepresentation/context/objects/representation_id/39737/id/35158/download/1/version/original",
+    "identifier": "NYSA_12590-97A_L1996_Ch0497",
+    "pdfPages": 60,
+    "approvalEvidence": "PDF page 1: chapter 497, laws of 1996, S.4293-D, governor action August 8, 1996.",
+    "commencementEvidence": "PDF page 8 (stamped 000013), sponsor memo: ninetieth day after enactment. PDF page 15 (stamped 000020), July 2 Insurance Department letter: 90 days after enactment. PDF page 36 (stamped 000041), bar report, corroborates.",
+    "calculation": "1996-08-08 + 90 calendar days = 1996-11-06; the date is derived from contemporaneous primary records, not Senate revision metadata.",
+    "evidenceLimit": "The inspected jacket supplies the approval cover and contemporaneous memoranda; the complete enrolled act text was not present in the extracted jacket. This record identifies the date as derived from jacket evidence.",
+    "sha256": "8822ccaba94600f05db9e5b930afa4266313f2df78bc42086bda867f2abb3b39"
+  }
 }

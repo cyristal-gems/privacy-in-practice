@@ -320,9 +320,13 @@
   {
     "state": "AR",
     "category": 4,
-    "status": "not_published",
-    "lawIds": [],
-    "sources": [],
+    "status": "published",
+    "lawIds": [
+      "ar-genetic-research"
+    ],
+    "sources": [
+      "https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-35/section-20-35-103/"
+    ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
     "complete": false
@@ -601,11 +605,13 @@
     "status": "published",
     "lawIds": [
       "ccpa",
-      "ca-genetic-dtc"
+      "ca-genetic-dtc",
+      "ca-cmia"
     ],
     "sources": [
       "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf",
-      "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=56.18."
+      "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=56.18.",
+      "https://codes.findlaw.com/ca/civil-code/civ-sect-56-10/"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -3641,11 +3647,13 @@
     "status": "published",
     "lawIds": [
       "mt-mental-health-digital",
-      "mt-mcdpa"
+      "mt-mcdpa",
+      "mt-health-disclosure"
     ],
     "sources": [
       "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0460/0500-0160-0050-0460.html",
-      "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html"
+      "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html",
+      "https://mca.legmt.gov/bills/mca/title_0500/chapter_0160/part_0050/section_0250/0500-0160-0050-0250.html"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -3710,9 +3718,13 @@
   {
     "state": "MT",
     "category": 9,
-    "status": "not_published",
-    "lawIds": [],
-    "sources": [],
+    "status": "published",
+    "lawIds": [
+      "mt-communications"
+    ],
+    "sources": [
+      "https://mca.legmt.gov/bills/2025/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html"
+    ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
     "complete": false
@@ -4690,10 +4702,12 @@
     "category": 9,
     "status": "published",
     "lawIds": [
-      "nv-health"
+      "nv-health",
+      "nv-private-conversations"
     ],
     "sources": [
-      "https://www.leg.state.nv.us/NRS/NRS-603A.html"
+      "https://www.leg.state.nv.us/NRS/NRS-603A.html",
+      "https://www.leg.state.nv.us/NRS/NRS-200.html"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -4760,10 +4774,12 @@
     "category": 4,
     "status": "published",
     "lawIds": [
-      "ny-patient-access"
+      "ny-patient-access",
+      "ny-genetic"
     ],
     "sources": [
-      "https://www.nysenate.gov/legislation/laws/PBH/18"
+      "https://www.nysenate.gov/legislation/laws/PBH/18",
+      "https://www.nysenate.gov/legislation/laws/CVR/79-L"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -5495,9 +5511,13 @@
   {
     "state": "RI",
     "category": 4,
-    "status": "not_published",
-    "lawIds": [],
-    "sources": [],
+    "status": "published",
+    "lawIds": [
+      "ri-health-confidentiality"
+    ],
+    "sources": [
+      "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm"
+    ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
     "complete": false
@@ -5546,11 +5566,13 @@
     "status": "published",
     "lawIds": [
       "ri-privacy",
-      "ri-breach"
+      "ri-breach",
+      "ri-health-confidentiality"
     ],
     "sources": [
       "https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm",
-      "https://webserver.rilegislature.gov/Statutes/TITLE11/11-49.3/INDEX.htm"
+      "https://webserver.rilegislature.gov/Statutes/TITLE11/11-49.3/INDEX.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37.3/5-37.3-4.htm"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -5777,12 +5799,14 @@
     "lawIds": [
       "sd-genetic-disclosure",
       "sd-genetic-employment",
-      "sd-consumer-genetic-privacy"
+      "sd-consumer-genetic-privacy",
+      "sd-disease-report-confidentiality"
     ],
     "sources": [
       "https://sdlegislature.gov/api/Statutes/58-1-25.1.html",
       "https://sdlegislature.gov/api/Statutes/60.html?all=true",
-      "https://sdlegislature.gov/api/Statutes/37-24-60.html"
+      "https://sdlegislature.gov/api/Statutes/37-24-60.html",
+      "https://sdlegislature.gov/api/Statutes/34-22.html?all=true"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -5849,9 +5873,13 @@
   {
     "state": "SD",
     "category": 9,
-    "status": "not_published",
-    "lawIds": [],
-    "sources": [],
+    "status": "published",
+    "lawIds": [
+      "sd-eavesdropping"
+    ],
+    "sources": [
+      "https://sdlegislature.gov/api/Statutes/23A-35A.html?all=true"
+    ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
     "complete": false
@@ -6819,11 +6847,13 @@
     "status": "published",
     "lawIds": [
       "wi-health-confidentiality",
-      "wi-insurance-information-privacy"
+      "wi-insurance-information-privacy",
+      "wi-treatment-confidentiality"
     ],
     "sources": [
       "https://docs.legis.wisconsin.gov/statutes/statutes/146/82",
-      "https://docs.legis.wisconsin.gov/code/admin_code/ins/25"
+      "https://docs.legis.wisconsin.gov/code/admin_code/ins/25",
+      "https://law.justia.com/codes/wisconsin/chapter-51/section-51-30/"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -7085,11 +7115,13 @@
     "status": "published",
     "lawIds": [
       "wy-student-data-policy",
-      "wy-ai-synthetic-sexual"
+      "wy-ai-synthetic-sexual",
+      "wy-public-records-privacy"
     ],
     "sources": [
       "https://ets.wyo.gov/about-us/statutes-and-rules/wyo-stat-21-2-202",
-      "https://www.wyoleg.gov/statutes/compress/title06.pdf"
+      "https://www.wyoleg.gov/statutes/compress/title06.pdf",
+      "https://wyoleg.gov/statutes/compress/title16.pdf"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -7100,10 +7132,12 @@
     "category": 4,
     "status": "published",
     "lawIds": [
-      "wy-genetic"
+      "wy-genetic",
+      "wy-public-records-privacy"
     ],
     "sources": [
-      "https://www.wyoleg.gov/statutes/compress/title35.pdf"
+      "https://www.wyoleg.gov/statutes/compress/title35.pdf",
+      "https://wyoleg.gov/statutes/compress/title16.pdf"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
@@ -7142,10 +7176,12 @@
     "category": 7,
     "status": "published",
     "lawIds": [
-      "wy-genetic"
+      "wy-genetic",
+      "wy-public-records-privacy"
     ],
     "sources": [
-      "https://www.wyoleg.gov/statutes/compress/title35.pdf"
+      "https://www.wyoleg.gov/statutes/compress/title35.pdf",
+      "https://wyoleg.gov/statutes/compress/title16.pdf"
     ],
     "notes": "Published source-backed records only. This is not an absence-of-law finding.",
     "lastAudit": "2026-11-30",
