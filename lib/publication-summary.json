@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-17",
-  "publishedRecords": 323,
+  "asOf": "2026-11-30",
+  "publishedRecords": 341,
   "statesRepresented": 50,
   "completeNationwideResearch": false,
   "publicationPolicy": "Records with unresolved factual gaps have been removed from this website. No missing fact is replaced by a guess. Counts describe this site, not every applicable law.",
@@ -51,21 +51,22 @@
     },
     {
       "state": "AZ",
-      "publishedRecords": 4,
-      "lastSourceReview": "2026-11-15",
+      "publishedRecords": 5,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         1,
         3,
         4,
         5,
         7,
-        8
+        8,
+        9
       ]
     },
     {
       "state": "CA",
-      "publishedRecords": 10,
-      "lastSourceReview": "2026-11-14",
+      "publishedRecords": 11,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -81,8 +82,8 @@
     },
     {
       "state": "CO",
-      "publishedRecords": 6,
-      "lastSourceReview": "2026-11-15",
+      "publishedRecords": 7,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -132,8 +133,8 @@
     },
     {
       "state": "FL",
-      "publishedRecords": 5,
-      "lastSourceReview": "2026-11-14",
+      "publishedRecords": 6,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -180,8 +181,8 @@
     },
     {
       "state": "IA",
-      "publishedRecords": 5,
-      "lastSourceReview": "2026-11-14",
+      "publishedRecords": 6,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -191,7 +192,8 @@
         5,
         6,
         7,
-        8
+        8,
+        9
       ]
     },
     {
@@ -276,8 +278,8 @@
     },
     {
       "state": "LA",
-      "publishedRecords": 7,
-      "lastSourceReview": "2026-11-14",
+      "publishedRecords": 8,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -308,8 +310,8 @@
     },
     {
       "state": "MD",
-      "publishedRecords": 5,
-      "lastSourceReview": "2026-11-16",
+      "publishedRecords": 6,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -325,12 +327,13 @@
     },
     {
       "state": "ME",
-      "publishedRecords": 6,
-      "lastSourceReview": "2026-11-13",
+      "publishedRecords": 7,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         1,
         2,
         3,
+        4,
         5,
         6,
         7,
@@ -388,10 +391,11 @@
     },
     {
       "state": "MS",
-      "publishedRecords": 7,
-      "lastSourceReview": "2026-11-16",
+      "publishedRecords": 8,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         1,
+        3,
         4,
         5,
         7,
@@ -401,12 +405,17 @@
     },
     {
       "state": "MT",
-      "publishedRecords": 3,
-      "lastSourceReview": "2026-11-12",
+      "publishedRecords": 4,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
+        0,
         1,
+        3,
         4,
-        7
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -505,8 +514,8 @@
     },
     {
       "state": "NV",
-      "publishedRecords": 5,
-      "lastSourceReview": "2026-11-12",
+      "publishedRecords": 6,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         1,
         3,
@@ -514,7 +523,8 @@
         5,
         6,
         7,
-        8
+        8,
+        9
       ]
     },
     {
@@ -535,9 +545,10 @@
     },
     {
       "state": "OH",
-      "publishedRecords": 7,
-      "lastSourceReview": "2026-11-14",
+      "publishedRecords": 9,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
+        1,
         3,
         4,
         5,
@@ -566,8 +577,8 @@
     },
     {
       "state": "OR",
-      "publishedRecords": 5,
-      "lastSourceReview": "2026-11-12",
+      "publishedRecords": 6,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -583,8 +594,8 @@
     },
     {
       "state": "PA",
-      "publishedRecords": 9,
-      "lastSourceReview": "2026-11-14",
+      "publishedRecords": 10,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         1,
         3,
@@ -598,8 +609,8 @@
     },
     {
       "state": "RI",
-      "publishedRecords": 4,
-      "lastSourceReview": "2026-11-13",
+      "publishedRecords": 5,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -613,8 +624,8 @@
     },
     {
       "state": "SC",
-      "publishedRecords": 8,
-      "lastSourceReview": "2026-11-14",
+      "publishedRecords": 9,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         1,
         2,
@@ -660,8 +671,8 @@
     },
     {
       "state": "TX",
-      "publishedRecords": 7,
-      "lastSourceReview": "2026-11-14",
+      "publishedRecords": 8,
+      "lastSourceReview": "2026-11-30",
       "categoriesWithPublishedRecords": [
         0,
         1,
@@ -671,7 +682,8 @@
         5,
         6,
         7,
-        8
+        8,
+        9
       ]
     },
     {
@@ -788,7 +800,5 @@
       ]
     }
   ],
-  "removedRecords": 30,
-  "publicationReviewComplete": true,
-  "publicationDecisionDate": "2026-11-19"
+  "publicationDecisionDate": "2026-11-30"
 }

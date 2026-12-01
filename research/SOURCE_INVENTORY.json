@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-11-17",
+  "asOf": "2026-11-30",
   "scope": "Sources cited by published records only; not an exhaustive-law or availability certification.",
-  "publishedRecords": 323,
-  "uniqueSourceUrls": 1377,
+  "publishedRecords": 341,
+  "uniqueSourceUrls": 1409,
   "sources": [
     {
       "url": "https://acc.dwd.wisconsin.gov/er/civilrights/discrimination/socialmedia.htm",
@@ -252,13 +252,6 @@
       ]
     },
     {
-      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=19.373.070",
-      "publisher": "app.leg.wa.gov",
-      "recordIds": [
-        "mhmd"
-      ]
-    },
-    {
       "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=49.44.200",
       "publisher": "app.leg.wa.gov",
       "recordIds": [
@@ -410,6 +403,13 @@
       "publisher": "archive.legmt.gov",
       "recordIds": [
         "ma-police-facial-search"
+      ]
+    },
+    {
+      "url": "https://archive.legmt.gov/content/Committees/Interim/2023-2024/Economic-Affairs/Meetings/May-2024/8.1-SB384-Memo.pdf",
+      "publisher": "archive.legmt.gov",
+      "recordIds": [
+        "mt-mcdpa"
       ]
     },
     {
@@ -595,6 +595,13 @@
       "publisher": "billstatus.ls.state.ms.us",
       "recordIds": [
         "ms-communications-interception"
+      ]
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2011/html/SB/2300-2399/SB2371SG.htm",
+      "publisher": "billstatus.ls.state.ms.us",
+      "recordIds": [
+        "ms-slds-privacy"
       ]
     },
     {
@@ -1069,6 +1076,20 @@
       ]
     },
     {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1349.19",
+      "publisher": "codes.ohio.gov",
+      "recordIds": [
+        "oh-breach"
+      ]
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1349.192",
+      "publisher": "codes.ohio.gov",
+      "recordIds": [
+        "oh-breach"
+      ]
+    },
+    {
       "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.24",
       "publisher": "codes.ohio.gov",
       "recordIds": [
@@ -1080,6 +1101,20 @@
       "publisher": "codes.ohio.gov",
       "recordIds": [
         "oh-workers-claim-privacy"
+      ]
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-2933.52",
+      "publisher": "codes.ohio.gov",
+      "recordIds": [
+        "oh-interception"
+      ]
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-2933.65",
+      "publisher": "codes.ohio.gov",
+      "recordIds": [
+        "oh-interception"
       ]
     },
     {
@@ -1194,13 +1229,6 @@
       "publisher": "comptroller.tn.gov",
       "recordIds": [
         "tn-agency-breach"
-      ]
-    },
-    {
-      "url": "https://consumer.sc.gov/index.php/identity-theft-unit/security-breach-notices",
-      "publisher": "consumer.sc.gov",
-      "recordIds": [
-        "sc-breach"
       ]
     },
     {
@@ -1657,6 +1685,13 @@
       "publisher": "docs.legis.wisconsin.gov",
       "recordIds": [
         "wi-personal-internet"
+      ]
+    },
+    {
+      "url": "https://dojmt.gov/office-of-consumer-protection/montana-consumer-data-privacy/",
+      "publisher": "dojmt.gov",
+      "recordIds": [
+        "mt-mcdpa"
       ]
     },
     {
@@ -2228,6 +2263,13 @@
       ]
     },
     {
+      "url": "https://law.justia.com/codes/california/code-civ/division-3/part-4/title-1-81/section-1798-83/",
+      "publisher": "law.justia.com",
+      "recordIds": [
+        "ca-shine-light"
+      ]
+    },
+    {
       "url": "https://law.justia.com/codes/california/code-civ/division-3/part-4/title-1-81/section-1798-84/",
       "publisher": "law.justia.com",
       "recordIds": [
@@ -2506,6 +2548,13 @@
       "publisher": "law.justia.com",
       "recordIds": [
         "ma-genetic"
+      ]
+    },
+    {
+      "url": "https://law.justia.com/codes/mississippi/title-37/chapter-154/section-37-154-3/",
+      "publisher": "law.justia.com",
+      "recordIds": [
+        "ms-slds-privacy"
       ]
     },
     {
@@ -2875,13 +2924,6 @@
       ]
     },
     {
-      "url": "https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-578/",
-      "publisher": "law.lis.virginia.gov",
-      "recordIds": [
-        "va-cdpa"
-      ]
-    },
-    {
       "url": "https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/",
       "publisher": "law.lis.virginia.gov",
       "recordIds": [
@@ -2956,6 +2998,13 @@
       "publisher": "laws.flrules.org",
       "recordIds": [
         "fl-fipa"
+      ]
+    },
+    {
+      "url": "https://laws.flrules.org/2021/216",
+      "publisher": "laws.flrules.org",
+      "recordIds": [
+        "fl-genetic-consent"
       ]
     },
     {
@@ -3709,6 +3758,13 @@
       ]
     },
     {
+      "url": "https://legis.la.gov/legis/Law.aspx?d=507863",
+      "publisher": "legis.la.gov",
+      "recordIds": [
+        "la-genetic-results"
+      ]
+    },
+    {
       "url": "https://legis.la.gov/legis/Law.aspx?d=78938",
       "publisher": "legis.la.gov",
       "recordIds": [
@@ -3916,6 +3972,13 @@
       "publisher": "legislature.maine.gov",
       "recordIds": [
         "me-facial-surveillance"
+      ]
+    },
+    {
+      "url": "https://legislature.maine.gov/legis/statutes/22/title22sec1711-C.html",
+      "publisher": "legislature.maine.gov",
+      "recordIds": [
+        "me-health"
       ]
     },
     {
@@ -4541,6 +4604,48 @@
       ]
     },
     {
+      "url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0030/0300-0140-0280-0030.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-mcdpa"
+      ]
+    },
+    {
+      "url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0040/0300-0140-0280-0040.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-mcdpa"
+      ]
+    },
+    {
+      "url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0080/0300-0140-0280-0080.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-mcdpa"
+      ]
+    },
+    {
+      "url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0170/0300-0140-0280-0170.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-mcdpa"
+      ]
+    },
+    {
+      "url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0200/0300-0140-0280-0200.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-mcdpa"
+      ]
+    },
+    {
+      "url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html",
+      "publisher": "mca.legmt.gov",
+      "recordIds": [
+        "mt-mcdpa"
+      ]
+    },
+    {
       "url": "https://mca.legmt.gov/bills/mca/title_0390/chapter_0020/part_0030/section_0070/0390-0020-0030-0070.html",
       "publisher": "mca.legmt.gov",
       "recordIds": [
@@ -4601,6 +4706,13 @@
       "publisher": "mgaleg.maryland.gov",
       "recordIds": [
         "md-employee-accounts"
+      ]
+    },
+    {
+      "url": "https://mgaleg.maryland.gov/2015RS/chapters_noln/Ch_413_hb0298E.pdf",
+      "publisher": "mgaleg.maryland.gov",
+      "recordIds": [
+        "md-student-operators"
       ]
     },
     {
@@ -4721,6 +4833,13 @@
       "publisher": "mgaleg.maryland.gov",
       "recordIds": [
         "md-modpa"
+      ]
+    },
+    {
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=4-131",
+      "publisher": "mgaleg.maryland.gov",
+      "recordIds": [
+        "md-student-operators"
       ]
     },
     {
@@ -5231,6 +5350,13 @@
       ]
     },
     {
+      "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/privacy/COPP_bus_reportinfo_sharing1.pdf",
+      "publisher": "oag.ca.gov",
+      "recordIds": [
+        "ca-shine-light"
+      ]
+    },
+    {
       "url": "https://oag.ca.gov/system/files/attachments/press-docs/Complaint_8.pdf",
       "publisher": "oag.ca.gov",
       "recordIds": [
@@ -5326,13 +5452,6 @@
       "publisher": "oksenate.gov",
       "recordIds": [
         "ok-government-breach"
-      ]
-    },
-    {
-      "url": "https://oksenate.gov/sites/default/files/2019-12/os70.pdf",
-      "publisher": "oksenate.gov",
-      "recordIds": [
-        "ok-student-credit-marketing-sale"
       ]
     },
     {
@@ -5739,6 +5858,13 @@
       ]
     },
     {
+      "url": "https://tcss.legis.texas.gov/docs/PE/htm/PE.16.htm",
+      "publisher": "tcss.legis.texas.gov",
+      "recordIds": [
+        "tx-communications-interception"
+      ]
+    },
+    {
       "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.503.htm",
       "publisher": "tcss.legis.texas.gov",
       "recordIds": [
@@ -5872,6 +5998,13 @@
       ]
     },
     {
+      "url": "https://webserver.rilegislature.gov/PublicLaws/Law14/law14188.htm",
+      "publisher": "webserver.rilegislature.gov",
+      "recordIds": [
+        "ri-student-social"
+      ]
+    },
+    {
       "url": "https://webserver.rilegislature.gov/PublicLaws/law14/law14188.htm",
       "publisher": "webserver.rilegislature.gov",
       "recordIds": [
@@ -5908,6 +6041,13 @@
       ]
     },
     {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE16/16-103/INDEX.htm",
+      "publisher": "webserver.rilegislature.gov",
+      "recordIds": [
+        "ri-student-social"
+      ]
+    },
+    {
       "url": "https://webserver.rilegislature.gov/Statutes/TITLE16/16-104/16-104-1.htm",
       "publisher": "webserver.rilegislature.gov",
       "recordIds": [
@@ -5916,13 +6056,6 @@
     },
     {
       "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-56/28-56-2.htm",
-      "publisher": "webserver.rilegislature.gov",
-      "recordIds": [
-        "ri-employee-social"
-      ]
-    },
-    {
-      "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-56/28-56-5.htm",
       "publisher": "webserver.rilegislature.gov",
       "recordIds": [
         "ri-employee-social"
@@ -6733,6 +6866,13 @@
       ]
     },
     {
+      "url": "https://www.azcourts.gov/Portals/0/27/Current%20ARS%20Violation%202024_1.pdf",
+      "publisher": "www.azcourts.gov",
+      "recordIds": [
+        "az-interception"
+      ]
+    },
+    {
       "url": "https://www.azcourts.gov/Portals/0/40/2006Leg/FinalLEGSumm.pdf",
       "publisher": "www.azcourts.gov",
       "recordIds": [
@@ -6765,6 +6905,20 @@
       "publisher": "www.azleg.gov",
       "recordIds": [
         "az-genetic-clinical"
+      ]
+    },
+    {
+      "url": "https://www.azleg.gov/ars/13/03005.htm",
+      "publisher": "www.azleg.gov",
+      "recordIds": [
+        "az-interception"
+      ]
+    },
+    {
+      "url": "https://www.azleg.gov/ars/13/03012.htm",
+      "publisher": "www.azleg.gov",
+      "recordIds": [
+        "az-interception"
       ]
     },
     {
@@ -7602,6 +7756,27 @@
       ]
     },
     {
+      "url": "https://www.leg.colorado.gov/bills/SB26-189",
+      "publisher": "www.leg.colorado.gov",
+      "recordIds": [
+        "co-admt-2027"
+      ]
+    },
+    {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0760/Sections/0760.40.html",
+      "publisher": "www.leg.state.fl.us",
+      "recordIds": [
+        "fl-genetic-consent"
+      ]
+    },
+    {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0817/Sections/0817.5655.html",
+      "publisher": "www.leg.state.fl.us",
+      "recordIds": [
+        "fl-genetic-consent"
+      ]
+    },
+    {
       "url": "https://www.leg.state.nv.us/App/NELIS/REL/77th2013/Bills/Passed/BecameLaw",
       "publisher": "www.leg.state.nv.us",
       "recordIds": [
@@ -7613,6 +7788,13 @@
       "publisher": "www.leg.state.nv.us",
       "recordIds": [
         "nv-online"
+      ]
+    },
+    {
+      "url": "https://www.leg.state.nv.us/App/Nelis/REL/82nd2023/Bills/Passed/BecameLaw",
+      "publisher": "www.leg.state.nv.us",
+      "recordIds": [
+        "nv-health"
       ]
     },
     {
@@ -7650,6 +7832,7 @@
       "publisher": "www.leg.state.nv.us",
       "recordIds": [
         "nv-breach-security",
+        "nv-health",
         "nv-online"
       ]
     },
@@ -7739,6 +7922,13 @@
       ]
     },
     {
+      "url": "https://www.leginfo.ca.gov/pub/03-04/bill/sen/sb_0001-0050/sb_27_bill_20030925_chaptered.pdf",
+      "publisher": "www.leginfo.ca.gov",
+      "recordIds": [
+        "ca-shine-light"
+      ]
+    },
+    {
       "url": "https://www.leginfo.ca.gov/pub/11-12/bill/asm/ab_1801-1850/ab_1844_bill_20120927_chaptered.html",
       "publisher": "www.leginfo.ca.gov",
       "recordIds": [
@@ -7802,6 +7992,13 @@
       ]
     },
     {
+      "url": "https://www.legis.iowa.gov/docs/code/2026/808B.2.pdf",
+      "publisher": "www.legis.iowa.gov",
+      "recordIds": [
+        "ia-interception"
+      ]
+    },
+    {
       "url": "https://www.legis.iowa.gov/docs/code/228.pdf",
       "publisher": "www.legis.iowa.gov",
       "recordIds": [
@@ -7812,6 +8009,7 @@
       "url": "https://www.legis.iowa.gov/docs/code/3.7.pdf",
       "publisher": "www.legis.iowa.gov",
       "recordIds": [
+        "ia-interception",
         "ia-personnel-access"
       ]
     },
@@ -7837,10 +8035,24 @@
       ]
     },
     {
+      "url": "https://www.legis.iowa.gov/docs/code/808B.pdf",
+      "publisher": "www.legis.iowa.gov",
+      "recordIds": [
+        "ia-interception"
+      ]
+    },
+    {
       "url": "https://www.legis.iowa.gov/docs/code/91B.pdf",
       "publisher": "www.legis.iowa.gov",
       "recordIds": [
         "ia-personnel-access"
+      ]
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/publications/iactc/73.1/CH0225.pdf",
+      "publisher": "www.legis.iowa.gov",
+      "recordIds": [
+        "ia-interception"
       ]
     },
     {
@@ -7970,6 +8182,13 @@
       ]
     },
     {
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/18/00.031..HTM",
+      "publisher": "www.legis.state.pa.us",
+      "recordIds": [
+        "pa-synthetic-intimate-images"
+      ]
+    },
+    {
       "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/18/00.057..HTM",
       "publisher": "www.legis.state.pa.us",
       "recordIds": [
@@ -8030,6 +8249,13 @@
       "publisher": "www.legis.state.pa.us",
       "recordIds": [
         "pa-breach"
+      ]
+    },
+    {
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2024/0/0125..HTM",
+      "publisher": "www.legis.state.pa.us",
+      "recordIds": [
+        "pa-synthetic-intimate-images"
       ]
     },
     {
@@ -9135,6 +9361,13 @@
       ]
     },
     {
+      "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2001orLaw0588ses.html",
+      "publisher": "www.oregonlegislature.gov",
+      "recordIds": [
+        "or-genetic-privacy"
+      ]
+    },
+    {
       "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2007orLaw0759.html",
       "publisher": "www.oregonlegislature.gov",
       "recordIds": [
@@ -9146,6 +9379,13 @@
       "publisher": "www.oregonlegislature.gov",
       "recordIds": [
         "or-workplace-social"
+      ]
+    },
+    {
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+      "publisher": "www.oregonlegislature.gov",
+      "recordIds": [
+        "or-genetic-privacy"
       ]
     },
     {
@@ -9176,6 +9416,13 @@
       "publisher": "www.oregonlegislature.gov",
       "recordIds": [
         "or-workplace-social"
+      ]
+    },
+    {
+      "url": "https://www.oregonlegislature.gov/citizen_engagement/Reports/2001SummaryOfLegislation.pdf",
+      "publisher": "www.oregonlegislature.gov",
+      "recordIds": [
+        "or-genetic-privacy"
       ]
     },
     {
@@ -9215,13 +9462,6 @@
     },
     {
       "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter146a/s146a.21.html",
-      "publisher": "www.pacodeandbulletin.gov",
-      "recordIds": [
-        "pa-insurance-financial-privacy"
-      ]
-    },
-    {
-      "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter146a/s146a.22.html",
       "publisher": "www.pacodeandbulletin.gov",
       "recordIds": [
         "pa-insurance-financial-privacy"
@@ -9466,13 +9706,6 @@
       ]
     },
     {
-      "url": "https://www.sccourts.org/resources/judicial-community/judicial-and-law-enforcement-personal-privacy-protection-act/",
-      "publisher": "www.sccourts.org",
-      "recordIds": [
-        "sc-judicial-officer-privacy"
-      ]
-    },
-    {
       "url": "https://www.scstatehouse.gov/code/t17c030.php",
       "publisher": "www.scstatehouse.gov",
       "recordIds": [
@@ -9526,6 +9759,13 @@
       "publisher": "www.scstatehouse.gov",
       "recordIds": [
         "sc-addictive-social-media-2027"
+      ]
+    },
+    {
+      "url": "https://www.scstatehouse.gov/code/t39c080",
+      "publisher": "www.scstatehouse.gov",
+      "recordIds": [
+        "sc-minor-online-privacy"
       ]
     },
     {
@@ -9606,13 +9846,6 @@
       ]
     },
     {
-      "url": "https://www.sos.state.tx.us/statdoc/data-brokers.shtml",
-      "publisher": "www.sos.state.tx.us",
-      "recordIds": [
-        "tx-broker-registration"
-      ]
-    },
-    {
       "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2016/2016-ohio-5026.pdf",
       "publisher": "www.supremecourt.ohio.gov",
       "recordIds": [
@@ -9673,13 +9906,6 @@
       "publisher": "www.wvinsurance.gov",
       "recordIds": [
         "wv-insurance-information-privacy"
-      ]
-    },
-    {
-      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_Code_Affected.cfm?btype=bill&cite=21++-++5+H-+++1&ctype=all&sessiontype=RS&year=2016",
-      "publisher": "www.wvlegislature.gov",
-      "recordIds": [
-        "wv-personal-social-employment"
       ]
     },
     {
