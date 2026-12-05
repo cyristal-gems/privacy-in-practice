@@ -27,6 +27,10 @@ Privacy in Practice helps visitors understand privacy and cybersecurity laws acr
 
 [Privacy in Practice](https://privacyinpractice.vercel.app)
 
+## License
+
+The original code is licensed under the [MIT License](LICENSE). The research summaries, guides, and other original written content are not covered by this license. Please contact for permission to reuse them. Third-party code, map data, and source documents remain subject to their own terms.
+
 ## 📱 Contact
 
 - **LinkedIn:** [linkedin.com/in/cyristalj](https://www.linkedin.com/in/cyristalj)
